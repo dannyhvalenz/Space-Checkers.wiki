@@ -1,5 +1,6 @@
 
 - [Home](https://github.com/dannyhvalenz/Space-Checkers/wiki)
+- [Estándar de codificación](https://github.com/dannyhvalenz/Space-Checkers/wiki/Est%C3%A1ndar-de-codificaci%C3%B3n)
 - [Requerimientos](https://github.com/dannyhvalenz/Space-Checkers/wiki/Requerimientos)
 - [Modelo de Dominio](https://github.com/dannyhvalenz/Space-Checkers/wiki/Modelo-de-Dominio)
 - Casos de Uso
@@ -14,4 +15,3 @@
   - [CU 09 - Cambiar Idioma](https://github.com/dannyhvalenz/Space-Checkers/wiki/Cambiar-Idioma)
   - [CU 10 - Enviar Invitación a Partida](https://github.com/dannyhvalenz/Space-Checkers/wiki/Enviar-Invitaci%C3%B3n-de-Partida)
   - [CU 11 - Enviar Mensaje en el Chat](https://github.com/dannyhvalenz/Space-Checkers/wiki/Enviar-Mensaje-en-el-Chat)
-- [Estándar de codificación](https://github.com/dannyhvalenz/Space-Checkers/wiki/Est%C3%A1ndar-de-codificaci%C3%B3n)

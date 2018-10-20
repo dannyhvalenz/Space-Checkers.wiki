@@ -1,5 +1,3 @@
-# Estándar de codificación
-
 ## Anidación
 
 <span align="float:justify">Los llaves abiertas simpre deben estar al principio de la línea después de la instrucción que comienza el bloque. El contenido dentro de las llaves debe tener una sangria de 1 tab o 4 espacios.</span>

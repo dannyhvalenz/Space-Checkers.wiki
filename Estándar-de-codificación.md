@@ -36,9 +36,17 @@ public class Foo
 
 
 
-## Constructores
+## Getter y Setter
+Los getters y setters se manejan como `properties` de C# haciendo referencia a atributos privados y se escriben con el mismo nombre del atributo pero con la primera letra en Mayuscula
 
-
+```c#
+private bool ocupada;
+public bool Ocupada
+{
+    get{return ocupada;}
+    set{ocupada = value;}
+}
+```
 
 ## Nombramiento
 

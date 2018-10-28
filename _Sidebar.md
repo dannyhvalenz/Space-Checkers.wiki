@@ -3,6 +3,7 @@
 - [Estándar de codificación](https://github.com/dannyhvalenz/Space-Checkers/wiki/Est%C3%A1ndar-de-codificaci%C3%B3n)
 - [Requerimientos](https://github.com/dannyhvalenz/Space-Checkers/wiki/Requerimientos)
 - [Modelo de Dominio](https://github.com/dannyhvalenz/Space-Checkers/wiki/Modelo-de-Dominio)
+- [Prototipo Inicial](https://github.com/dannyhvalenz/Space-Checkers/wiki/Prototipo)
 - Casos de Uso
   - [CU 01 - Iniciar Sesión](https://github.com/dannyhvalenz/Space-Checkers/wiki/Iniciar-Sesi%C3%B3n)
   - [CU 02 - Registrar Cuenta](https://github.com/dannyhvalenz/Space-Checkers/wiki/Registrar-Cuenta)

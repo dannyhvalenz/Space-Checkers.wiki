@@ -2,6 +2,8 @@
 
 By [@Manolomon](https://github.com/Manolomon)
 
+Figma View Link: https://www.figma.com/file/dk1oTWpKwDtp6M8AeZK1STLW/Chinese-Checkers
+
 ## Menu Principal
 ![index](https://user-images.githubusercontent.com/31350932/47623622-3662c080-dad9-11e8-9e73-cc9cde8ff879.png)
 

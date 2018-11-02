@@ -1,1 +1,1 @@
-RAZOR Development 2018
+© 2018 RAZOR Development

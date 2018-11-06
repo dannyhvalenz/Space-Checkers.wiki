@@ -17,3 +17,4 @@
   - [CU 10 - Enviar Invitación a Partida](https://github.com/dannyhvalenz/Space-Checkers/wiki/Enviar-Invitaci%C3%B3n-de-Partida)
   - [CU 11 - Enviar Mensaje en el Chat](https://github.com/dannyhvalenz/Space-Checkers/wiki/Enviar-Mensaje-en-el-Chat)
 - [Estructura de Servidor y Servicios](https://github.com/dannyhvalenz/Space-Checkers/wiki/Estructura-de-Servidor-y-Servicios)
+- [Referencias y Third-Party Software](https://github.com/dannyhvalenz/Space-Checkers/wiki/Referencias-y-Third-Party-Software)

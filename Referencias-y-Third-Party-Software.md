@@ -1,0 +1,25 @@
+# Referencias
+
+- [Animación de Button](https://github.com/dannyhvalenz/Space-Checkers/blob/master/Space%20Checkers/Assets/Scripts/UIControls/ButtonAnimation.cs)
+  - Autor: JoeStrout. (2011). _How to change Button sprite AND text color?_ Consultado el: 22/Octubre/2018, en Unity Fourms.
+  Sitio web: https://forum.unity.com/threads/how-to-change-button-sprite-and-text-color.324741/
+
+- Interfaz Gráfica de Chat
+  - Autor: sushanta1991. (2016). _How to create Chat Screen with new Unity UI._ Consultado el: 1/Noviembre/2018, en Blogspot.
+  Sitio web: https://sushanta1991.blogspot.com/2016/11/how-to-create-chat-screen-with-new.html
+
+- [Módulo de Internacionalización](https://github.com/dannyhvalenz/Space-Checkers/tree/master/Space%20Checkers/Assets/Scripts/Internationalization)
+  - Basado en el tutorial: [_Live Training Localization Tools_](https://www.youtube.com/watch?v=5Kt9jbnqzKA&list=PLX2vGYjWbI0TWkV9aEYq93bOX2kwseqUT) del canal oficial en Youtube de [Unity](https://www.youtube.com/user/Unity3D)
+
+- [Shader Blur](https://github.com/dannyhvalenz/Space-Checkers/blob/master/Space%20Checkers/Assets/Shaders/Blur.shader)
+  - Autor: pedroahpolonio. (2015). _[Solved] Dynamic Blurred Background on UI._ Consultado el: 07/Septiembre/2018, en Unity Forums. 
+  Sitio web: https://forum.unity.com/threads/solved-dynamic-blurred-background-on-ui.345083/
+
+# Third-Party Software
+
+- Package SSTools
+  - https://github.com/sseasycode/SSTools
+- socket.io-unity
+  - https://github.com/floatinghotpot/socket.io-unity
+- LoopBack
+  - https://loopback.io/

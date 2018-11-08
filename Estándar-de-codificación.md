@@ -152,7 +152,7 @@ public class Account
 
 ## Variables Públicas
 
-Las variables <u>solo</u> pueden ser públicas si se hace la referencia desde el inspector de Unity.
+Las variables **sólo** pueden ser públicas si se hace la referencia desde el inspector de Unity.
 
 ```c#
 public class Casilla : MonoBehaviour 

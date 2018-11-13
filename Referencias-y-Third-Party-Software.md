@@ -4,7 +4,11 @@
   - Autor: JoeStrout. (2011). _How to change Button sprite AND text color?_ Consultado el: 22/Octubre/2018, en Unity Fourms.
   Sitio web: https://forum.unity.com/threads/how-to-change-button-sprite-and-text-color.324741/
 
-- Interfaz Gráfica de Chat
+- [Cifrado Aalgoritmo SHA256](https://github.com/dannyhvalenz/Space-Checkers/blob/master/Space%20Checkers/Assets/Scripts/Security/HashManager.cs)
+  - Autor Bychenko, D. (2013). _Obtain SHA-256 string of a string_ Consultado el: 12/Noviembre/2018, en StackOverflow.
+  Sitio web: https://stackoverflow.com/questions/16999361/obtain-sha-256-string-of-a-string
+
+- [Interfaz Gráfica de Chat](https://github.com/dannyhvalenz/Space-Checkers/blob/master/Space%20Checkers/Assets/Prefabs/ChatObj.prefab)
   - Autor: sushanta1991. (2016). _How to create Chat Screen with new Unity UI._ Consultado el: 1/Noviembre/2018, en Blogspot.
   Sitio web: https://sushanta1991.blogspot.com/2016/11/how-to-create-chat-screen-with-new.html
 

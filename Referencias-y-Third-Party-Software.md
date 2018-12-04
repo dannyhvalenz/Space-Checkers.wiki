@@ -23,6 +23,9 @@
   - Autor: GeekLaunch. (2017). _nodejs template emails._ Consultado el: 13/Octubre/2018, en Github.com.
      Sitio Web: https://github.com/GeekLaunch/nodejs-template-emails
 
+- [Gestion de mensajes](https://github.com/nhnent/socket.io-client-unity3d/wiki/Sample#1-send-and-receive-messages)
+  - Autor: NHN Entertainment. (2017). _Socket.io Client Unity 3d._ Consultado el: 3/Diciembre/2018, en Github.com. Sitio Web: https://github.com/nhnent/socket.io-client-unity3d/wiki/Sample#1-send-and-receive-messages
+
 # Third-Party Software
 
 - Package SSTools

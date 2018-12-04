@@ -15,26 +15,15 @@ else
 
 Las llaves **nunca** deben ser opcionales, incluso para los bloques de instrucciones individuales.
 
-### Declaraciones de una sola línea
-
-Las declaraciones de una sola línea pueden tener llaves que comienzan y terminan en la misma línea.
-
-```c#
-public class Foo
-{
-    int bar;
-   
-    public int Bar
-    {
-       get { return bar; }
-       set { bar = value; }
-    }
-}
-```
-
 ## Comentarios
-
-
+Los comentarios deberán ser de la siguiente forma:
+```c#
+/// <summary>
+/// Método que muestra todos los mensajes enviados por el usuario
+/// </summary>
+/// <returns>The message.</returns>
+/// <param name="msg">Message.</param>
+```
 
 ## Getter y Setter
 Los getters y setters se manejan como `properties` de C# haciendo referencia a atributos privados y se escriben con el mismo nombre del atributo pero con la primera letra en Mayuscula

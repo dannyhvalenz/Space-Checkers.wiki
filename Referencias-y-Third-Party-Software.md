@@ -26,10 +26,28 @@
 - [Gestion de mensajes](https://github.com/nhnent/socket.io-client-unity3d/wiki/Sample#1-send-and-receive-messages)
   - Autor: NHN Entertainment. (2017). _Socket.io Client Unity 3d._ Consultado el: 3/Diciembre/2018, en Github.com. Sitio Web: https://github.com/nhnent/socket.io-client-unity3d/wiki/Sample#1-send-and-receive-messages
 
+# Música y Visuales
+
+- Star Light Looping
+  - Autor: Eric Matyas
+  - Fuente: https://soundimage.org/sci-fi-2/
+  - Acuerdo de Uso: _Free Music, Sound Effects and Images for Your Projects by Eric Matyas._
+- Sci Fi
+  - Autor: Bensound
+  - Fuente: https://www.bensound.com/royalty-free-music/track/sci-fi
+  - Acuerdo de Uso: Creative Commons. _You are free to use this music in your multimedia project (online videos(YouTube,...), websites, animations, etc.) as long as you credit Bensound.com, For example: "Music: www.bensound.com" or "Royalty Free Music from Bensound"_
+- Arte de Main Titles basada en:
+  - VIBRANT UNIVERSE
+  - Autor: Polar Vectors
+  - Fuente: https://polarvectors.com/shop/freebies/vibrant-universe-creator-freebie/
+  - Acuerdo de Uso: _Available for commercial use with [Standard License](https://polarvectors.com/faq/)_
+
 # Third-Party Software
 
 - Package SSTools
   - https://github.com/sseasycode/SSTools
+- Bar Chart
+  - https://github.com/LewisJohnson/unity-ui-examples/tree/master/Assets/ScreenSpace/BarChart
 - socket.io-unity
   - https://github.com/floatinghotpot/socket.io-unity
 - LoopBack

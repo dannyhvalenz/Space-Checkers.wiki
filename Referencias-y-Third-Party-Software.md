@@ -19,6 +19,10 @@
   - Autor: pedroahpolonio. (2015). _[Solved] Dynamic Blurred Background on UI._ Consultado el: 07/Septiembre/2018, en Unity Forums. 
   Sitio web: https://forum.unity.com/threads/solved-dynamic-blurred-background-on-ui.345083/
 
+- [Gestion de correos] (https://github.com/dannyhvalenz/Space-Checkers/tree/master/Space%20Checkers/Servidor/server)
+  - Autor: GeekLaunch. (2017). _nodejs template emails._ Consultado el: 13/Octubre/2018, en Github.com.
+     Sitio Web: https://github.com/GeekLaunch/nodejs-template-emails
+
 # Third-Party Software
 
 - Package SSTools

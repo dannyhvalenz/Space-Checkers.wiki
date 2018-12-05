@@ -1,15 +1,17 @@
 ## Anidación
 
-<span align="float:justify">Los llaves abiertas simpre deben estar al principio de la línea después de la instrucción que comienza el bloque. El contenido dentro de las llaves debe tener una sangria de 1 tab o 4 espacios.</span>
+<span align="float:justify">Los llaves abiertas siempre deben estar al principio de la línea después de la instrucción que comienza el bloque, con excepción de la declaración de clases. El contenido dentro de las llaves debe tener una sangría de 1 tab o 4 espacios.</span>
 
 ```c#
-if (someExpression)
-{
-   DoSomething();
-}
-else
-{
-   DoSomethingElse();
+public class Casilla : MonoBehaviour  {
+  if (someExpression)
+  {
+    DoSomething();
+  }
+  else
+  {
+    DoSomethingElse();
+  }
 }
 ```
 
@@ -26,15 +28,9 @@ Los comentarios deberán ser de la siguiente forma:
 ```
 
 ## Getter y Setter
-Los getters y setters se manejan como `properties` de C# haciendo referencia a atributos privados y se escriben con el mismo nombre del atributo pero con la primera letra en Mayuscula
-
+Los getters y setters se manejan como `properties` de C# haciendo referencia a atributos simples por medio de propiedades automáticas.
 ```c#
-private bool ocupada;
-public bool Ocupada
-{
-    get{return ocupada;}
-    set{ocupada = value;}
-}
+public string Nombre {get; set;}
 ```
 
 ## Nombramiento
@@ -42,8 +38,7 @@ public bool Ocupada
 1. Utilizar **PascalCasing** para nombrar métodos, propiedades, eventos y clases
 
 ```c#
-public class ClientActivity
-{
+public class ClientActivity {
     public void ClearStatistics()
     {
         //...
@@ -54,8 +49,7 @@ public class ClientActivity
 2. Utiliza **camelCasing** para variables locales y argumentos de métodos
 
 ```c#
-public class UserLog
-{
+public class UserLog {
     public void Add(LogEvent logEvent)
     {
         int itemCount = logEvent.Items.Count;
@@ -108,12 +102,10 @@ UriPart uriPart;
 6. Usar el prefijo **I** para las interfaces. Los nombres de las interfaces son **sustantivos** (frases) o **adjetivos**
 
 ```c#
-public interface IShape
-{
+public interface IShape {
 	
 }
-public interface IGroupable
-{
+public interface IGroupable {
 	
 }
 ```
@@ -121,8 +113,7 @@ public interface IGroupable
 7. Declarar todas las variables al inicio de la clase, las variables estáticas irán hasta arriba
 
 ```c#
-public class Account
-{
+public class Account {
     public static string BankName;
     public static decimal Reserves;
  
@@ -144,8 +135,7 @@ public class Account
 Las variables **sólo** pueden ser públicas si se hace la referencia desde el inspector de Unity.
 
 ```c#
-public class Casilla : MonoBehaviour 
-{
+public class Casilla : MonoBehaviour {
 	public GameObject casillaDI;
 	public GameObject casillaI;
 }
